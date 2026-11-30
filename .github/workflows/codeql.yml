@@ -32,7 +32,7 @@ jobs:
           languages: ${{ matrix.language }}
 
       - name: Autobuild
-        uses: github/codeql-action/autobuild@adfda868f108ac4222129de456ea554034a27db7 # v4
+        uses: github/codeql-action/autobuild@394261f58ca899c6084b9e4e4e20d50ca22a19f7 # v4
 
       - name: Analyze
         uses: github/codeql-action/analyze@adfda868f108ac4222129de456ea554034a27db7 # v4
